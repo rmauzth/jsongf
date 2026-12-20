@@ -50190,7 +50190,7 @@
     "freeDalcomCoin": 0,
     "freeDiamond": 9963929,
     "freeHeadphone": 99999,
-    "freeRhythmPoint": 687230,
+    "freeRhythmPoint": 687230000,
     "headphone": 0,
     "isRegularUser": true,
     "language": 6,
@@ -50201,7 +50201,7 @@
       "g": 4,
       "l": 1
     },
-    "maxCardInvenCount": 9999,
+    "maxCardInvenCount": 999999,
     "myLobbyBg": null,
     "myMember": 3,
     "nickname": "Buddy",
@@ -50210,21 +50210,21 @@
     "profileImage": null,
     "rhythmPoint": 0,
     "specialUserCode": 0,
-    "themeChanger": 0,
+    "themeChanger": 99,
     "tutorialStep": 1
   },
   "records": {
     "10001_2": {
-      "allPerfect": false,
+      "allPerfect": true,
       "combo": 1230,
       "difficult": 2,
       "musicCode": 10001,
       "score": 2578988,
-      "stars": 2,
+      "stars": 3,
       "updatedAt": 1797755989026
     },
     "12002_2": {
-      "allPerfect": false,
+      "allPerfect": true,
       "combo": 1804,
       "difficult": 2,
       "musicCode": 12002,
@@ -50233,16 +50233,16 @@
       "updatedAt": 1797755756323
     },
     "15001_2": {
-      "allPerfect": false,
+      "allPerfect": true,
       "combo": 610,
       "difficult": 2,
       "musicCode": 15001,
       "score": 2841861,
-      "stars": 2,
+      "stars": 3,
       "updatedAt": 1797756318781
     },
     "5003_2": {
-      "allPerfect": false,
+      "allPerfect": true,
       "combo": 1150,
       "difficult": 2,
       "musicCode": 5003,
@@ -50251,21 +50251,21 @@
       "updatedAt": 1797677521974
     },
     "6001_2": {
-      "allPerfect": false,
+      "allPerfect": true,
       "combo": 936,
       "difficult": 2,
       "musicCode": 6001,
       "score": 2622284,
-      "stars": 2,
+      "stars": 3,
       "updatedAt": 1797755349662
     },
     "8001_2": {
-      "allPerfect": false,
+      "allPerfect": true,
       "combo": 1069,
       "difficult": 2,
       "musicCode": 8001,
       "score": 1737263,
-      "stars": 2,
+      "stars": 3,
       "updatedAt": 1797677717399
     }
   },
