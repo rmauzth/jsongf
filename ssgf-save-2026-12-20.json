@@ -27983,10 +27983,10 @@
       "grade": 4,
       "isEquip": true,
       "isLock": false,
-      "isPrism": false,
-      "level": 1,
+      "isPrism": true,
+      "level": 49,
       "objectID": 3377,
-      "score": 101
+      "score": 171
     },
     {
       "cardID": 12054,
@@ -28357,10 +28357,10 @@
       "grade": 4,
       "isEquip": true,
       "isLock": false,
-      "isPrism": false,
-      "level": 1,
+      "isPrism": true,
+      "level": 49,
       "objectID": 3413,
-      "score": 101
+      "score": 191
     },
     {
       "cardID": 1018,
@@ -29784,13 +29784,13 @@
     {
       "cardID": 4066,
       "energy": 71,
-      "grade": 3,
+      "grade": 4,
       "isEquip": true,
       "isLock": false,
-      "isPrism": false,
+      "isPrism": true,
       "level": 1,
       "objectID": 3546,
-      "score": 67
+      "score": 607
     },
     {
       "cardID": 13078,
@@ -30084,10 +30084,10 @@
       "grade": 4,
       "isEquip": true,
       "isLock": false,
-      "isPrism": false,
-      "level": 1,
+      "isPrism": true,
+      "level": 49,
       "objectID": 3574,
-      "score": 101
+      "score": 191
     },
     {
       "cardID": 4041,
@@ -30502,10 +30502,10 @@
       "grade": 4,
       "isEquip": true,
       "isLock": false,
-      "isPrism": false,
-      "level": 1,
+      "isPrism": true,
+      "level": 49,
       "objectID": 3613,
-      "score": 101
+      "score": 141
     },
     {
       "cardID": 7009,
@@ -30876,10 +30876,10 @@
       "grade": 4,
       "isEquip": true,
       "isLock": false,
-      "isPrism": false,
-      "level": 1,
+      "isPrism": true,
+      "level": 44,
       "objectID": 3648,
-      "score": 101
+      "score": 191
     },
     {
       "cardID": 3003,
